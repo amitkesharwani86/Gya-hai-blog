@@ -1,0 +1,117 @@
+---
+title: "jQuery Tutorial"
+description: "Learn jQuery from selectors and DOM manipulation to events, AJAX, plugins, and working effectively in legacy codebases."
+---
+
+# Master jQuery
+
+This guide takes you from beginner to advanced jQuery concepts with practical examples, important ideas to master, and a clear progression for real projects.
+
+Use the sections below in order. If a topic feels heavy, slow down and practice the code samples before moving on.
+## Who Should Learn This
+Learn jQuery from selectors and DOM manipulation to events, AJAX, plugins, and working effectively in legacy codebases. This path is for learners who want to build user interfaces, understand browser behavior, and move from static pages to production-ready web apps.
+
+## Complete Topic Map
+This tutorial is designed as a full learning path instead of a short article. Work through the concepts in this order so your understanding grows layer by layer.
+1. Start with selecting elements, changing text or attributes, responding to events, and understanding why jQuery became popular.
+2. Practice traversing the DOM, adding classes, and handling user interaction with concise syntax.
+3. Learn to read jQuery code even if you plan to build future apps with modern frameworks.
+1. Study effects, forms, AJAX requests, event delegation, and plugin usage because many real projects still contain these patterns.
+2. Understand the differences between jQuery abstractions and native modern browser APIs.
+3. Learn how to progressively improve older code without breaking behavior.
+1. Advanced jQuery work is usually about maintenance, migration, and risk-aware refactoring rather than building greenfield products.
+2. Study how to replace fragile selectors, reduce duplicated event bindings, and move toward component-based architecture over time.
+3. Learn where jQuery remains practical for quick scripting and where modern alternatives are better.
+
+## Beginner Foundations
+Start with page structure, syntax, file organization, and the smallest useful workflow. Focus on reading examples, changing one thing at a time, and understanding what the browser actually renders. At this stage, your goal is to build comfort with the syntax, vocabulary, and mental models that make jQuery usable.
+1. Start with selecting elements, changing text or attributes, responding to events, and understanding why jQuery became popular.
+2. Practice traversing the DOM, adding classes, and handling user interaction with concise syntax.
+3. Learn to read jQuery code even if you plan to build future apps with modern frameworks.
+
+## Intermediate Concepts
+Move into reusable components, layout systems, stateful behavior, debugging with browser tools, and patterns that improve maintainability when the codebase grows. Intermediate learning is where isolated syntax turns into real problem solving.
+1. Study effects, forms, AJAX requests, event delegation, and plugin usage because many real projects still contain these patterns.
+2. Understand the differences between jQuery abstractions and native modern browser APIs.
+3. Learn how to progressively improve older code without breaking behavior.
+
+## Advanced Concepts
+Study performance budgets, accessibility audits, architecture tradeoffs, design systems, SSR or SSG behavior where relevant, and strategies for scaling teams and code. Advanced work means making better tradeoffs, building larger systems, and understanding why one design decision is stronger than another.
+1. Advanced jQuery work is usually about maintenance, migration, and risk-aware refactoring rather than building greenfield products.
+2. Study how to replace fragile selectors, reduce duplicated event bindings, and move toward component-based architecture over time.
+3. Learn where jQuery remains practical for quick scripting and where modern alternatives are better.
+
+## Foundation Topic 1
+Start with selecting elements, changing text or attributes, responding to events, and understanding why jQuery became popular. When studying jQuery, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 2
+Practice traversing the DOM, adding classes, and handling user interaction with concise syntax. When studying jQuery, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 3
+Learn to read jQuery code even if you plan to build future apps with modern frameworks. When studying jQuery, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 1
+Study effects, forms, AJAX requests, event delegation, and plugin usage because many real projects still contain these patterns. When studying jQuery, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 2
+Understand the differences between jQuery abstractions and native modern browser APIs. When studying jQuery, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 3
+Learn how to progressively improve older code without breaking behavior. When studying jQuery, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 1
+Advanced jQuery work is usually about maintenance, migration, and risk-aware refactoring rather than building greenfield products. When studying jQuery, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 2
+Study how to replace fragile selectors, reduce duplicated event bindings, and move toward component-based architecture over time. When studying jQuery, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 3
+Learn where jQuery remains practical for quick scripting and where modern alternatives are better. When studying jQuery, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Click Handler
+Study the following javascript example carefully, then change one part and observe how the output or behavior changes.
+```javascript
+$("#toggle-btn").on("click", function () {
+  $(".menu").toggleClass("is-open");
+});
+```
+
+## AJAX Request
+Study the following javascript example carefully, then change one part and observe how the output or behavior changes.
+```javascript
+$.get("/api/posts", function (data) {
+  data.forEach(function (post) {
+    $("#posts").append("<li>" + post.title + "</li>");
+  });
+});
+```
+
+## How To Study This Topic Deeply
+For deep learning, do not read jQuery passively. First, read the concept and restate it in your own words. Next, type the sample code manually instead of copy-pasting it. Then modify the example, break it on purpose, and fix it. Finally, build a tiny project or solve a small problem that forces you to use the concept without looking at the answer immediately.
+
+## Full Concept Coverage Checklist
+Before moving on, make sure you can explain the following areas with confidence.
+Beginner coverage:
+1. Start with selecting elements, changing text or attributes, responding to events, and understanding why jQuery became popular.
+2. Practice traversing the DOM, adding classes, and handling user interaction with concise syntax.
+3. Learn to read jQuery code even if you plan to build future apps with modern frameworks.
+Intermediate coverage:
+1. Study effects, forms, AJAX requests, event delegation, and plugin usage because many real projects still contain these patterns.
+2. Understand the differences between jQuery abstractions and native modern browser APIs.
+3. Learn how to progressively improve older code without breaking behavior.
+Advanced coverage:
+1. Advanced jQuery work is usually about maintenance, migration, and risk-aware refactoring rather than building greenfield products.
+2. Study how to replace fragile selectors, reduce duplicated event bindings, and move toward component-based architecture over time.
+3. Learn where jQuery remains practical for quick scripting and where modern alternatives are better.
+
+## Practice Roadmap
+Build small clones first, then rebuild the same interface with cleaner semantics, stronger responsiveness, and better naming. Repetition matters more than novelty in the early stages. Refactor a legacy jQuery page by extracting repeated selectors, using delegated events, and replacing fragile AJAX flows with cleaner abstractions.
+
+## Project Ideas
+A good way to master jQuery is to build in layers. Start with one micro project that uses only the beginner topics. Then build one medium project using the intermediate concepts. Finally, create one polished project that demonstrates the advanced ideas, documentation, testing, and thoughtful tradeoff decisions.
+
+## Interview And Revision Focus
+If you are learning jQuery for placements, freelancing, or job readiness, focus on being able to define core terms clearly, compare similar concepts, write code without depending on autocomplete for every line, debug small mistakes quickly, and explain why your chosen solution is better than at least one alternative.
+
+## Common Mistakes
+A common mistake when learning jQuery is rushing into advanced syntax before the foundational mental model is stable. Another is copying code without predicting what should happen first. Slow practice, small experiments, and regular explanation in your own words will make this topic stick.

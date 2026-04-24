@@ -1,0 +1,123 @@
+---
+title: "TypeScript Tutorial"
+description: "Learn TypeScript from types and interfaces to generics, narrowing, API contracts, and safer large-scale JavaScript."
+---
+
+# Master TypeScript
+
+This guide takes you from beginner to advanced TypeScript concepts with practical examples, important ideas to master, and a clear progression for real projects.
+
+Use the sections below in order. If a topic feels heavy, slow down and practice the code samples before moving on.
+## Who Should Learn This
+Learn TypeScript from types and interfaces to generics, narrowing, API contracts, and safer large-scale JavaScript. This roadmap helps you learn syntax, problem solving, and software design so you can write code confidently instead of memorizing disconnected commands.
+
+## Complete Topic Map
+This tutorial is designed as a full learning path instead of a short article. Work through the concepts in this order so your understanding grows layer by layer.
+1. Start with primitive types, arrays, objects, functions, interfaces, and type aliases so TypeScript feels like helpful guidance rather than friction.
+2. Understand compile-time checking, why types do not exist at runtime, and how TypeScript improves confidence in refactors.
+3. Practice annotating small JavaScript programs and fixing the errors until the feedback loop becomes natural.
+1. Study unions, intersections, generics, type narrowing, enums or literal unions, and typed async code.
+2. Learn how to model APIs, props, configuration objects, and return values clearly instead of using any as an escape hatch.
+3. Get comfortable reading library types and compiler messages.
+1. Move into advanced generics, utility types, mapped types, discriminated unions, declaration files, and framework integration.
+2. Understand the tradeoff between maximal type cleverness and types that a team can actually maintain.
+3. Study configuration choices, strict mode, and migration strategies for existing JavaScript projects.
+
+## Beginner Foundations
+Begin with variables, control flow, functions, collections, and basic input-output. The first milestone is being able to read a problem statement and turn it into working code. At this stage, your goal is to build comfort with the syntax, vocabulary, and mental models that make TypeScript usable.
+1. Start with primitive types, arrays, objects, functions, interfaces, and type aliases so TypeScript feels like helpful guidance rather than friction.
+2. Understand compile-time checking, why types do not exist at runtime, and how TypeScript improves confidence in refactors.
+3. Practice annotating small JavaScript programs and fixing the errors until the feedback loop becomes natural.
+
+## Intermediate Concepts
+Once syntax feels comfortable, learn modules, error handling, data modeling, testing, standard libraries, and debugging strategies that make programs easier to trust. Intermediate learning is where isolated syntax turns into real problem solving.
+1. Study unions, intersections, generics, type narrowing, enums or literal unions, and typed async code.
+2. Learn how to model APIs, props, configuration objects, and return values clearly instead of using any as an escape hatch.
+3. Get comfortable reading library types and compiler messages.
+
+## Advanced Concepts
+Advanced work means understanding runtime behavior, concurrency or parallelism, memory implications, architecture patterns, profiling, and tradeoffs between clarity and performance. Advanced work means making better tradeoffs, building larger systems, and understanding why one design decision is stronger than another.
+1. Move into advanced generics, utility types, mapped types, discriminated unions, declaration files, and framework integration.
+2. Understand the tradeoff between maximal type cleverness and types that a team can actually maintain.
+3. Study configuration choices, strict mode, and migration strategies for existing JavaScript projects.
+
+## Foundation Topic 1
+Start with primitive types, arrays, objects, functions, interfaces, and type aliases so TypeScript feels like helpful guidance rather than friction. When studying TypeScript, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 2
+Understand compile-time checking, why types do not exist at runtime, and how TypeScript improves confidence in refactors. When studying TypeScript, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 3
+Practice annotating small JavaScript programs and fixing the errors until the feedback loop becomes natural. When studying TypeScript, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 1
+Study unions, intersections, generics, type narrowing, enums or literal unions, and typed async code. When studying TypeScript, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 2
+Learn how to model APIs, props, configuration objects, and return values clearly instead of using any as an escape hatch. When studying TypeScript, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 3
+Get comfortable reading library types and compiler messages. When studying TypeScript, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 1
+Move into advanced generics, utility types, mapped types, discriminated unions, declaration files, and framework integration. When studying TypeScript, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 2
+Understand the tradeoff between maximal type cleverness and types that a team can actually maintain. When studying TypeScript, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 3
+Study configuration choices, strict mode, and migration strategies for existing JavaScript projects. When studying TypeScript, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Typed Function
+Study the following typescript example carefully, then change one part and observe how the output or behavior changes.
+```typescript
+type Course = {
+  id: number;
+  title: string;
+  isPublished: boolean;
+};
+
+function publish(course: Course): Course {
+  return { ...course, isPublished: true };
+}
+```
+
+## Generic Helper
+Study the following typescript example carefully, then change one part and observe how the output or behavior changes.
+```typescript
+function firstItem<T>(items: T[]): T | undefined {
+  return items[0];
+}
+
+const first = firstItem(["HTML", "CSS", "JS"]);
+```
+
+## How To Study This Topic Deeply
+For deep learning, do not read TypeScript passively. First, read the concept and restate it in your own words. Next, type the sample code manually instead of copy-pasting it. Then modify the example, break it on purpose, and fix it. Finally, build a tiny project or solve a small problem that forces you to use the concept without looking at the answer immediately.
+
+## Full Concept Coverage Checklist
+Before moving on, make sure you can explain the following areas with confidence.
+Beginner coverage:
+1. Start with primitive types, arrays, objects, functions, interfaces, and type aliases so TypeScript feels like helpful guidance rather than friction.
+2. Understand compile-time checking, why types do not exist at runtime, and how TypeScript improves confidence in refactors.
+3. Practice annotating small JavaScript programs and fixing the errors until the feedback loop becomes natural.
+Intermediate coverage:
+1. Study unions, intersections, generics, type narrowing, enums or literal unions, and typed async code.
+2. Learn how to model APIs, props, configuration objects, and return values clearly instead of using any as an escape hatch.
+3. Get comfortable reading library types and compiler messages.
+Advanced coverage:
+1. Move into advanced generics, utility types, mapped types, discriminated unions, declaration files, and framework integration.
+2. Understand the tradeoff between maximal type cleverness and types that a team can actually maintain.
+3. Study configuration choices, strict mode, and migration strategies for existing JavaScript projects.
+
+## Practice Roadmap
+Solve tiny exercises daily, then write medium-sized scripts and refactor them. The goal is not just making code run but making it readable on the second pass. Convert a medium-sized JavaScript app to strict TypeScript while improving API contracts and reducing runtime mistakes.
+
+## Project Ideas
+A good way to master TypeScript is to build in layers. Start with one micro project that uses only the beginner topics. Then build one medium project using the intermediate concepts. Finally, create one polished project that demonstrates the advanced ideas, documentation, testing, and thoughtful tradeoff decisions.
+
+## Interview And Revision Focus
+If you are learning TypeScript for placements, freelancing, or job readiness, focus on being able to define core terms clearly, compare similar concepts, write code without depending on autocomplete for every line, debug small mistakes quickly, and explain why your chosen solution is better than at least one alternative.
+
+## Common Mistakes
+A common mistake when learning TypeScript is rushing into advanced syntax before the foundational mental model is stable. Another is copying code without predicting what should happen first. Slow practice, small experiments, and regular explanation in your own words will make this topic stick.

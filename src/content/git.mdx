@@ -1,0 +1,115 @@
+---
+title: "Git Tutorial"
+description: "Learn Git from commits and branches to collaboration, history inspection, rebasing, and safe day-to-day workflows."
+---
+
+# Master Git
+
+This guide takes you from beginner to advanced Git concepts with practical examples, important ideas to master, and a clear progression for real projects.
+
+Use the sections below in order. If a topic feels heavy, slow down and practice the code samples before moving on.
+## Who Should Learn This
+Learn Git from commits and branches to collaboration, history inspection, rebasing, and safe day-to-day workflows. These tutorials help you become faster and more reliable by learning the tools around programming, not just programming languages themselves.
+
+## Complete Topic Map
+This tutorial is designed as a full learning path instead of a short article. Work through the concepts in this order so your understanding grows layer by layer.
+1. Start with repositories, commits, branches, staging, and the mental model that Git records snapshots rather than simple file diffs in isolation.
+2. Practice status, add, commit, log, and diff until you can describe exactly what changed and what is still uncommitted.
+3. Learn small, intentional commits because clean history is a collaboration tool, not just a personal backup.
+1. Study merge, rebase, pull requests, stash, restore, cherry-pick, and how remote branches map to local work.
+2. Understand conflict resolution calmly by reading both sides and deciding the intended final state instead of accepting random chunks.
+3. Use history inspection commands to answer questions about bugs, regressions, and ownership.
+1. Move into branch strategy, bisect, reflog, release flows, protected branches, and recovery from common mistakes without panic.
+2. Learn the safety implications of rewriting history and when force-pushing is acceptable or dangerous.
+3. Study how teams use Git to support code review, deployment, and incident response.
+
+## Beginner Foundations
+Learn the core interface, essential commands, file organization, and the minimum workflow needed to complete a real task from start to finish. At this stage, your goal is to build comfort with the syntax, vocabulary, and mental models that make Git usable.
+1. Start with repositories, commits, branches, staging, and the mental model that Git records snapshots rather than simple file diffs in isolation.
+2. Practice status, add, commit, log, and diff until you can describe exactly what changed and what is still uncommitted.
+3. Learn small, intentional commits because clean history is a collaboration tool, not just a personal backup.
+
+## Intermediate Concepts
+Add automation, scripting, configuration, collaboration patterns, and troubleshooting skills so the tool becomes part of your thinking process. Intermediate learning is where isolated syntax turns into real problem solving.
+1. Study merge, rebase, pull requests, stash, restore, cherry-pick, and how remote branches map to local work.
+2. Understand conflict resolution calmly by reading both sides and deciding the intended final state instead of accepting random chunks.
+3. Use history inspection commands to answer questions about bugs, regressions, and ownership.
+
+## Advanced Concepts
+Advanced usage focuses on customization, integration with the rest of the stack, repeatable workflows, and risk reduction during larger changes. Advanced work means making better tradeoffs, building larger systems, and understanding why one design decision is stronger than another.
+1. Move into branch strategy, bisect, reflog, release flows, protected branches, and recovery from common mistakes without panic.
+2. Learn the safety implications of rewriting history and when force-pushing is acceptable or dangerous.
+3. Study how teams use Git to support code review, deployment, and incident response.
+
+## Foundation Topic 1
+Start with repositories, commits, branches, staging, and the mental model that Git records snapshots rather than simple file diffs in isolation. When studying Git, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 2
+Practice status, add, commit, log, and diff until you can describe exactly what changed and what is still uncommitted. When studying Git, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 3
+Learn small, intentional commits because clean history is a collaboration tool, not just a personal backup. When studying Git, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 1
+Study merge, rebase, pull requests, stash, restore, cherry-pick, and how remote branches map to local work. When studying Git, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 2
+Understand conflict resolution calmly by reading both sides and deciding the intended final state instead of accepting random chunks. When studying Git, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 3
+Use history inspection commands to answer questions about bugs, regressions, and ownership. When studying Git, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 1
+Move into branch strategy, bisect, reflog, release flows, protected branches, and recovery from common mistakes without panic. When studying Git, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 2
+Learn the safety implications of rewriting history and when force-pushing is acceptable or dangerous. When studying Git, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 3
+Study how teams use Git to support code review, deployment, and incident response. When studying Git, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Core Workflow
+Study the following bash example carefully, then change one part and observe how the output or behavior changes.
+```bash
+git status
+git add src/app/page.tsx
+git commit -m "Add home page improvements"
+```
+
+## Inspecting History
+Study the following bash example carefully, then change one part and observe how the output or behavior changes.
+```bash
+git log --oneline --graph --decorate -10
+git diff HEAD~1..HEAD
+git show <commit-hash>
+```
+
+## How To Study This Topic Deeply
+For deep learning, do not read Git passively. First, read the concept and restate it in your own words. Next, type the sample code manually instead of copy-pasting it. Then modify the example, break it on purpose, and fix it. Finally, build a tiny project or solve a small problem that forces you to use the concept without looking at the answer immediately.
+
+## Full Concept Coverage Checklist
+Before moving on, make sure you can explain the following areas with confidence.
+Beginner coverage:
+1. Start with repositories, commits, branches, staging, and the mental model that Git records snapshots rather than simple file diffs in isolation.
+2. Practice status, add, commit, log, and diff until you can describe exactly what changed and what is still uncommitted.
+3. Learn small, intentional commits because clean history is a collaboration tool, not just a personal backup.
+Intermediate coverage:
+1. Study merge, rebase, pull requests, stash, restore, cherry-pick, and how remote branches map to local work.
+2. Understand conflict resolution calmly by reading both sides and deciding the intended final state instead of accepting random chunks.
+3. Use history inspection commands to answer questions about bugs, regressions, and ownership.
+Advanced coverage:
+1. Move into branch strategy, bisect, reflog, release flows, protected branches, and recovery from common mistakes without panic.
+2. Learn the safety implications of rewriting history and when force-pushing is acceptable or dangerous.
+3. Study how teams use Git to support code review, deployment, and incident response.
+
+## Practice Roadmap
+Use the tool in a real project. Small daily usage builds intuition much faster than reading long reference pages without applying them. Manage a real feature branch from start to merge, including review feedback, conflict resolution, and a clean final history.
+
+## Project Ideas
+A good way to master Git is to build in layers. Start with one micro project that uses only the beginner topics. Then build one medium project using the intermediate concepts. Finally, create one polished project that demonstrates the advanced ideas, documentation, testing, and thoughtful tradeoff decisions.
+
+## Interview And Revision Focus
+If you are learning Git for placements, freelancing, or job readiness, focus on being able to define core terms clearly, compare similar concepts, write code without depending on autocomplete for every line, debug small mistakes quickly, and explain why your chosen solution is better than at least one alternative.
+
+## Common Mistakes
+A common mistake when learning Git is rushing into advanced syntax before the foundational mental model is stable. Another is copying code without predicting what should happen first. Slow practice, small experiments, and regular explanation in your own words will make this topic stick.

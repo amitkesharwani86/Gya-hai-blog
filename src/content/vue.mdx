@@ -1,0 +1,124 @@
+---
+title: "Vue Tutorial"
+description: "Learn Vue from template syntax and reactivity to components, composables, routing, and maintainable front-end architecture."
+---
+
+# Master Vue
+
+This guide takes you from beginner to advanced Vue concepts with practical examples, important ideas to master, and a clear progression for real projects.
+
+Use the sections below in order. If a topic feels heavy, slow down and practice the code samples before moving on.
+## Who Should Learn This
+Learn Vue from template syntax and reactivity to components, composables, routing, and maintainable front-end architecture. This path is for learners who want to build user interfaces, understand browser behavior, and move from static pages to production-ready web apps.
+
+## Complete Topic Map
+This tutorial is designed as a full learning path instead of a short article. Work through the concepts in this order so your understanding grows layer by layer.
+1. Start with template syntax, reactive state, event handling, conditional rendering, and list rendering.
+2. Understand Vue's component model and how single-file components combine template, logic, and style cleanly.
+3. Practice building small UIs that react to user input without overcomplicating state.
+1. Study props, emits, computed values, watchers, composables, forms, and routing with realistic examples.
+2. Learn the Composition API and how it helps organize logic around features rather than lifecycle fragments.
+3. Get comfortable debugging reactivity issues and data-flow mistakes.
+1. Move into state management, SSR or SSG concepts, performance, code splitting, and architecture for larger applications.
+2. Understand tradeoffs between simple reactive code and abstracted composable-heavy designs.
+3. Study testing and accessibility in Vue interfaces.
+
+## Beginner Foundations
+Start with page structure, syntax, file organization, and the smallest useful workflow. Focus on reading examples, changing one thing at a time, and understanding what the browser actually renders. At this stage, your goal is to build comfort with the syntax, vocabulary, and mental models that make Vue usable.
+1. Start with template syntax, reactive state, event handling, conditional rendering, and list rendering.
+2. Understand Vue's component model and how single-file components combine template, logic, and style cleanly.
+3. Practice building small UIs that react to user input without overcomplicating state.
+
+## Intermediate Concepts
+Move into reusable components, layout systems, stateful behavior, debugging with browser tools, and patterns that improve maintainability when the codebase grows. Intermediate learning is where isolated syntax turns into real problem solving.
+1. Study props, emits, computed values, watchers, composables, forms, and routing with realistic examples.
+2. Learn the Composition API and how it helps organize logic around features rather than lifecycle fragments.
+3. Get comfortable debugging reactivity issues and data-flow mistakes.
+
+## Advanced Concepts
+Study performance budgets, accessibility audits, architecture tradeoffs, design systems, SSR or SSG behavior where relevant, and strategies for scaling teams and code. Advanced work means making better tradeoffs, building larger systems, and understanding why one design decision is stronger than another.
+1. Move into state management, SSR or SSG concepts, performance, code splitting, and architecture for larger applications.
+2. Understand tradeoffs between simple reactive code and abstracted composable-heavy designs.
+3. Study testing and accessibility in Vue interfaces.
+
+## Foundation Topic 1
+Start with template syntax, reactive state, event handling, conditional rendering, and list rendering. When studying Vue, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 2
+Understand Vue's component model and how single-file components combine template, logic, and style cleanly. When studying Vue, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 3
+Practice building small UIs that react to user input without overcomplicating state. When studying Vue, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 1
+Study props, emits, computed values, watchers, composables, forms, and routing with realistic examples. When studying Vue, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 2
+Learn the Composition API and how it helps organize logic around features rather than lifecycle fragments. When studying Vue, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 3
+Get comfortable debugging reactivity issues and data-flow mistakes. When studying Vue, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 1
+Move into state management, SSR or SSG concepts, performance, code splitting, and architecture for larger applications. When studying Vue, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 2
+Understand tradeoffs between simple reactive code and abstracted composable-heavy designs. When studying Vue, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 3
+Study testing and accessibility in Vue interfaces. When studying Vue, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Reactive Counter
+Study the following vue example carefully, then change one part and observe how the output or behavior changes.
+```vue
+<script setup>
+import { ref } from "vue";
+
+const count = ref(0);
+</script>
+
+<template>
+  <button @click="count++">Count: {{ count }}</button>
+</template>
+```
+
+## Computed Property
+Study the following vue example carefully, then change one part and observe how the output or behavior changes.
+```vue
+<script setup>
+import { computed, ref } from "vue";
+
+const marks = ref([72, 88, 91]);
+const average = computed(() => marks.value.reduce((a, b) => a + b, 0) / marks.value.length);
+</script>
+```
+
+## How To Study This Topic Deeply
+For deep learning, do not read Vue passively. First, read the concept and restate it in your own words. Next, type the sample code manually instead of copy-pasting it. Then modify the example, break it on purpose, and fix it. Finally, build a tiny project or solve a small problem that forces you to use the concept without looking at the answer immediately.
+
+## Full Concept Coverage Checklist
+Before moving on, make sure you can explain the following areas with confidence.
+Beginner coverage:
+1. Start with template syntax, reactive state, event handling, conditional rendering, and list rendering.
+2. Understand Vue's component model and how single-file components combine template, logic, and style cleanly.
+3. Practice building small UIs that react to user input without overcomplicating state.
+Intermediate coverage:
+1. Study props, emits, computed values, watchers, composables, forms, and routing with realistic examples.
+2. Learn the Composition API and how it helps organize logic around features rather than lifecycle fragments.
+3. Get comfortable debugging reactivity issues and data-flow mistakes.
+Advanced coverage:
+1. Move into state management, SSR or SSG concepts, performance, code splitting, and architecture for larger applications.
+2. Understand tradeoffs between simple reactive code and abstracted composable-heavy designs.
+3. Study testing and accessibility in Vue interfaces.
+
+## Practice Roadmap
+Build small clones first, then rebuild the same interface with cleaner semantics, stronger responsiveness, and better naming. Repetition matters more than novelty in the early stages. Build a Vue learning dashboard with composables, routing, async data loading, and a clear component tree.
+
+## Project Ideas
+A good way to master Vue is to build in layers. Start with one micro project that uses only the beginner topics. Then build one medium project using the intermediate concepts. Finally, create one polished project that demonstrates the advanced ideas, documentation, testing, and thoughtful tradeoff decisions.
+
+## Interview And Revision Focus
+If you are learning Vue for placements, freelancing, or job readiness, focus on being able to define core terms clearly, compare similar concepts, write code without depending on autocomplete for every line, debug small mistakes quickly, and explain why your chosen solution is better than at least one alternative.
+
+## Common Mistakes
+A common mistake when learning Vue is rushing into advanced syntax before the foundational mental model is stable. Another is copying code without predicting what should happen first. Slow practice, small experiments, and regular explanation in your own words will make this topic stick.

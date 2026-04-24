@@ -1,0 +1,136 @@
+---
+title: "React Tutorial"
+description: "Learn React from components and props to hooks, state management, rendering strategy, and scalable UI architecture."
+---
+
+# Master React
+
+This guide takes you from beginner to advanced React concepts with practical examples, important ideas to master, and a clear progression for real projects.
+
+Use the sections below in order. If a topic feels heavy, slow down and practice the code samples before moving on.
+## Who Should Learn This
+Learn React from components and props to hooks, state management, rendering strategy, and scalable UI architecture. This path is for learners who want to build user interfaces, understand browser behavior, and move from static pages to production-ready web apps.
+
+## Complete Topic Map
+This tutorial is designed as a full learning path instead of a short article. Work through the concepts in this order so your understanding grows layer by layer.
+1. Start with JSX, components, props, and state so you understand React as a way to describe UI from data.
+2. Learn one-way data flow, rendering, event handling, conditional output, and list rendering before introducing abstractions too early.
+3. Practice decomposing a page into reusable components with clear responsibilities.
+1. Study hooks such as useState and useEffect, form handling, derived UI, lifting state, and basic routing concepts.
+2. Understand how React re-renders, why stable data flow matters, and how bugs often come from stale mental models rather than syntax.
+3. Get comfortable fetching data, handling loading and error states, and separating presentational concerns from domain logic.
+1. Move into performance, server and client rendering differences, state libraries, custom hooks, and architecture for larger product surfaces.
+2. Study accessibility, testing, optimistic updates, transitions, and when not to over-engineer memoization or global state.
+3. Learn how React fits into frameworks like Next.js where routing, data loading, and rendering modes matter.
+
+## Beginner Foundations
+Start with page structure, syntax, file organization, and the smallest useful workflow. Focus on reading examples, changing one thing at a time, and understanding what the browser actually renders. At this stage, your goal is to build comfort with the syntax, vocabulary, and mental models that make React usable.
+1. Start with JSX, components, props, and state so you understand React as a way to describe UI from data.
+2. Learn one-way data flow, rendering, event handling, conditional output, and list rendering before introducing abstractions too early.
+3. Practice decomposing a page into reusable components with clear responsibilities.
+
+## Intermediate Concepts
+Move into reusable components, layout systems, stateful behavior, debugging with browser tools, and patterns that improve maintainability when the codebase grows. Intermediate learning is where isolated syntax turns into real problem solving.
+1. Study hooks such as useState and useEffect, form handling, derived UI, lifting state, and basic routing concepts.
+2. Understand how React re-renders, why stable data flow matters, and how bugs often come from stale mental models rather than syntax.
+3. Get comfortable fetching data, handling loading and error states, and separating presentational concerns from domain logic.
+
+## Advanced Concepts
+Study performance budgets, accessibility audits, architecture tradeoffs, design systems, SSR or SSG behavior where relevant, and strategies for scaling teams and code. Advanced work means making better tradeoffs, building larger systems, and understanding why one design decision is stronger than another.
+1. Move into performance, server and client rendering differences, state libraries, custom hooks, and architecture for larger product surfaces.
+2. Study accessibility, testing, optimistic updates, transitions, and when not to over-engineer memoization or global state.
+3. Learn how React fits into frameworks like Next.js where routing, data loading, and rendering modes matter.
+
+## Foundation Topic 1
+Start with JSX, components, props, and state so you understand React as a way to describe UI from data. When studying React, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 2
+Learn one-way data flow, rendering, event handling, conditional output, and list rendering before introducing abstractions too early. When studying React, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 3
+Practice decomposing a page into reusable components with clear responsibilities. When studying React, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 1
+Study hooks such as useState and useEffect, form handling, derived UI, lifting state, and basic routing concepts. When studying React, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 2
+Understand how React re-renders, why stable data flow matters, and how bugs often come from stale mental models rather than syntax. When studying React, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 3
+Get comfortable fetching data, handling loading and error states, and separating presentational concerns from domain logic. When studying React, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 1
+Move into performance, server and client rendering differences, state libraries, custom hooks, and architecture for larger product surfaces. When studying React, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 2
+Study accessibility, testing, optimistic updates, transitions, and when not to over-engineer memoization or global state. When studying React, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 3
+Learn how React fits into frameworks like Next.js where routing, data loading, and rendering modes matter. When studying React, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Component and State
+Study the following jsx example carefully, then change one part and observe how the output or behavior changes.
+```jsx
+import { useState } from "react";
+
+export default function Counter() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <button onClick={() => setCount(count + 1)}>
+      Clicked {count} times
+    </button>
+  );
+}
+```
+
+## Derived List UI
+Study the following jsx example carefully, then change one part and observe how the output or behavior changes.
+```jsx
+const lessons = [
+  { id: 1, title: "Arrays", done: true },
+  { id: 2, title: "Trees", done: false },
+];
+
+export function LessonList() {
+  return (
+    <ul>
+      {lessons.map((lesson) => (
+        <li key={lesson.id}>
+          {lesson.title} {lesson.done ? "Done" : "Pending"}
+        </li>
+      ))}
+    </ul>
+  );
+}
+```
+
+## How To Study This Topic Deeply
+For deep learning, do not read React passively. First, read the concept and restate it in your own words. Next, type the sample code manually instead of copy-pasting it. Then modify the example, break it on purpose, and fix it. Finally, build a tiny project or solve a small problem that forces you to use the concept without looking at the answer immediately.
+
+## Full Concept Coverage Checklist
+Before moving on, make sure you can explain the following areas with confidence.
+Beginner coverage:
+1. Start with JSX, components, props, and state so you understand React as a way to describe UI from data.
+2. Learn one-way data flow, rendering, event handling, conditional output, and list rendering before introducing abstractions too early.
+3. Practice decomposing a page into reusable components with clear responsibilities.
+Intermediate coverage:
+1. Study hooks such as useState and useEffect, form handling, derived UI, lifting state, and basic routing concepts.
+2. Understand how React re-renders, why stable data flow matters, and how bugs often come from stale mental models rather than syntax.
+3. Get comfortable fetching data, handling loading and error states, and separating presentational concerns from domain logic.
+Advanced coverage:
+1. Move into performance, server and client rendering differences, state libraries, custom hooks, and architecture for larger product surfaces.
+2. Study accessibility, testing, optimistic updates, transitions, and when not to over-engineer memoization or global state.
+3. Learn how React fits into frameworks like Next.js where routing, data loading, and rendering modes matter.
+
+## Practice Roadmap
+Build small clones first, then rebuild the same interface with cleaner semantics, stronger responsiveness, and better naming. Repetition matters more than novelty in the early stages. Build a multi-page learning app with reusable components, local state, async data loading, and a clean component hierarchy.
+
+## Project Ideas
+A good way to master React is to build in layers. Start with one micro project that uses only the beginner topics. Then build one medium project using the intermediate concepts. Finally, create one polished project that demonstrates the advanced ideas, documentation, testing, and thoughtful tradeoff decisions.
+
+## Interview And Revision Focus
+If you are learning React for placements, freelancing, or job readiness, focus on being able to define core terms clearly, compare similar concepts, write code without depending on autocomplete for every line, debug small mistakes quickly, and explain why your chosen solution is better than at least one alternative.
+
+## Common Mistakes
+A common mistake when learning React is rushing into advanced syntax before the foundational mental model is stable. Another is copying code without predicting what should happen first. Slow practice, small experiments, and regular explanation in your own words will make this topic stick.

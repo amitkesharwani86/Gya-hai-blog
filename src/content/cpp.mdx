@@ -1,0 +1,134 @@
+---
+title: "C++ Tutorial"
+description: "Learn C++ from syntax and OOP to STL, templates, memory ownership, and performance-focused software design."
+---
+
+# Master C++
+
+This guide takes you from beginner to advanced C++ concepts with practical examples, important ideas to master, and a clear progression for real projects.
+
+Use the sections below in order. If a topic feels heavy, slow down and practice the code samples before moving on.
+## Who Should Learn This
+Learn C++ from syntax and OOP to STL, templates, memory ownership, and performance-focused software design. This roadmap helps you learn syntax, problem solving, and software design so you can write code confidently instead of memorizing disconnected commands.
+
+## Complete Topic Map
+This tutorial is designed as a full learning path instead of a short article. Work through the concepts in this order so your understanding grows layer by layer.
+1. Start with variables, loops, functions, classes, references, and basic object-oriented concepts while building simple console programs.
+2. Understand the differences between C and modern C++, especially RAII, constructors, destructors, and type-safe abstractions.
+3. Practice using standard input-output and containers instead of re-implementing everything from scratch too early.
+1. Study vectors, maps, iterators, algorithms, smart pointers, inheritance, polymorphism, and exception handling.
+2. Learn pass-by-value versus pass-by-reference, copy semantics, and why resource ownership is central to good C++ design.
+3. Use the STL heavily to improve both speed of development and code clarity.
+1. Move into templates, move semantics, concurrency, performance profiling, custom allocators, and advanced generic programming patterns.
+2. Understand when low-level control is necessary and when expressive standard abstractions are the better choice.
+3. For interviews and competitive coding, learn STL fluency; for production software, learn safety and maintainability equally well.
+
+## Beginner Foundations
+Begin with variables, control flow, functions, collections, and basic input-output. The first milestone is being able to read a problem statement and turn it into working code. At this stage, your goal is to build comfort with the syntax, vocabulary, and mental models that make C++ usable.
+1. Start with variables, loops, functions, classes, references, and basic object-oriented concepts while building simple console programs.
+2. Understand the differences between C and modern C++, especially RAII, constructors, destructors, and type-safe abstractions.
+3. Practice using standard input-output and containers instead of re-implementing everything from scratch too early.
+
+## Intermediate Concepts
+Once syntax feels comfortable, learn modules, error handling, data modeling, testing, standard libraries, and debugging strategies that make programs easier to trust. Intermediate learning is where isolated syntax turns into real problem solving.
+1. Study vectors, maps, iterators, algorithms, smart pointers, inheritance, polymorphism, and exception handling.
+2. Learn pass-by-value versus pass-by-reference, copy semantics, and why resource ownership is central to good C++ design.
+3. Use the STL heavily to improve both speed of development and code clarity.
+
+## Advanced Concepts
+Advanced work means understanding runtime behavior, concurrency or parallelism, memory implications, architecture patterns, profiling, and tradeoffs between clarity and performance. Advanced work means making better tradeoffs, building larger systems, and understanding why one design decision is stronger than another.
+1. Move into templates, move semantics, concurrency, performance profiling, custom allocators, and advanced generic programming patterns.
+2. Understand when low-level control is necessary and when expressive standard abstractions are the better choice.
+3. For interviews and competitive coding, learn STL fluency; for production software, learn safety and maintainability equally well.
+
+## Foundation Topic 1
+Start with variables, loops, functions, classes, references, and basic object-oriented concepts while building simple console programs. When studying C++, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 2
+Understand the differences between C and modern C++, especially RAII, constructors, destructors, and type-safe abstractions. When studying C++, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 3
+Practice using standard input-output and containers instead of re-implementing everything from scratch too early. When studying C++, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 1
+Study vectors, maps, iterators, algorithms, smart pointers, inheritance, polymorphism, and exception handling. When studying C++, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 2
+Learn pass-by-value versus pass-by-reference, copy semantics, and why resource ownership is central to good C++ design. When studying C++, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 3
+Use the STL heavily to improve both speed of development and code clarity. When studying C++, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 1
+Move into templates, move semantics, concurrency, performance profiling, custom allocators, and advanced generic programming patterns. When studying C++, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 2
+Understand when low-level control is necessary and when expressive standard abstractions are the better choice. When studying C++, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 3
+For interviews and competitive coding, learn STL fluency; for production software, learn safety and maintainability equally well. When studying C++, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Vector and Algorithm
+Study the following cpp example carefully, then change one part and observe how the output or behavior changes.
+```cpp
+#include <algorithm>
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<int> values = {7, 2, 9, 4};
+    sort(values.begin(), values.end());
+    for (int value : values) cout << value << " ";
+}
+```
+
+## Class Example
+Study the following cpp example carefully, then change one part and observe how the output or behavior changes.
+```cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+class User {
+public:
+    string name;
+    explicit User(string name) : name(name) {}
+    void greet() const { cout << "Hello, " << name << endl; }
+};
+
+int main() {
+    User user("Aman");
+    user.greet();
+}
+```
+
+## How To Study This Topic Deeply
+For deep learning, do not read C++ passively. First, read the concept and restate it in your own words. Next, type the sample code manually instead of copy-pasting it. Then modify the example, break it on purpose, and fix it. Finally, build a tiny project or solve a small problem that forces you to use the concept without looking at the answer immediately.
+
+## Full Concept Coverage Checklist
+Before moving on, make sure you can explain the following areas with confidence.
+Beginner coverage:
+1. Start with variables, loops, functions, classes, references, and basic object-oriented concepts while building simple console programs.
+2. Understand the differences between C and modern C++, especially RAII, constructors, destructors, and type-safe abstractions.
+3. Practice using standard input-output and containers instead of re-implementing everything from scratch too early.
+Intermediate coverage:
+1. Study vectors, maps, iterators, algorithms, smart pointers, inheritance, polymorphism, and exception handling.
+2. Learn pass-by-value versus pass-by-reference, copy semantics, and why resource ownership is central to good C++ design.
+3. Use the STL heavily to improve both speed of development and code clarity.
+Advanced coverage:
+1. Move into templates, move semantics, concurrency, performance profiling, custom allocators, and advanced generic programming patterns.
+2. Understand when low-level control is necessary and when expressive standard abstractions are the better choice.
+3. For interviews and competitive coding, learn STL fluency; for production software, learn safety and maintainability equally well.
+
+## Practice Roadmap
+Solve tiny exercises daily, then write medium-sized scripts and refactor them. The goal is not just making code run but making it readable on the second pass. Build a small inventory or banking system with classes, STL containers, file persistence, and testable design.
+
+## Project Ideas
+A good way to master C++ is to build in layers. Start with one micro project that uses only the beginner topics. Then build one medium project using the intermediate concepts. Finally, create one polished project that demonstrates the advanced ideas, documentation, testing, and thoughtful tradeoff decisions.
+
+## Interview And Revision Focus
+If you are learning C++ for placements, freelancing, or job readiness, focus on being able to define core terms clearly, compare similar concepts, write code without depending on autocomplete for every line, debug small mistakes quickly, and explain why your chosen solution is better than at least one alternative.
+
+## Common Mistakes
+A common mistake when learning C++ is rushing into advanced syntax before the foundational mental model is stable. Another is copying code without predicting what should happen first. Slow practice, small experiments, and regular explanation in your own words will make this topic stick.

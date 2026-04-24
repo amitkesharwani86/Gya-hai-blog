@@ -1,0 +1,134 @@
+---
+title: "Go Tutorial"
+description: "Learn Go from syntax and structs to concurrency, interfaces, APIs, and production systems programming."
+---
+
+# Master Go
+
+This guide takes you from beginner to advanced Go concepts with practical examples, important ideas to master, and a clear progression for real projects.
+
+Use the sections below in order. If a topic feels heavy, slow down and practice the code samples before moving on.
+## Who Should Learn This
+Learn Go from syntax and structs to concurrency, interfaces, APIs, and production systems programming. This roadmap helps you learn syntax, problem solving, and software design so you can write code confidently instead of memorizing disconnected commands.
+
+## Complete Topic Map
+This tutorial is designed as a full learning path instead of a short article. Work through the concepts in this order so your understanding grows layer by layer.
+1. Start with variables, functions, slices, maps, structs, and the simple syntax that makes Go approachable and explicit.
+2. Understand package structure, error returns, and why Go favors readability and composition over heavy abstraction.
+3. Practice writing command-line tools and tiny servers to build confidence quickly.
+1. Study interfaces, methods, modules, testing, JSON handling, and HTTP server development.
+2. Learn idiomatic error handling, dependency boundaries, and how to keep code simple under growth.
+3. Get comfortable with the standard library before relying heavily on external packages.
+1. Move into goroutines, channels, concurrency patterns, context propagation, profiling, and production observability.
+2. Understand the tradeoffs between simplicity and flexibility in Go architecture.
+3. Study deployment and performance behaviors common in backend services written in Go.
+
+## Beginner Foundations
+Begin with variables, control flow, functions, collections, and basic input-output. The first milestone is being able to read a problem statement and turn it into working code. At this stage, your goal is to build comfort with the syntax, vocabulary, and mental models that make Go usable.
+1. Start with variables, functions, slices, maps, structs, and the simple syntax that makes Go approachable and explicit.
+2. Understand package structure, error returns, and why Go favors readability and composition over heavy abstraction.
+3. Practice writing command-line tools and tiny servers to build confidence quickly.
+
+## Intermediate Concepts
+Once syntax feels comfortable, learn modules, error handling, data modeling, testing, standard libraries, and debugging strategies that make programs easier to trust. Intermediate learning is where isolated syntax turns into real problem solving.
+1. Study interfaces, methods, modules, testing, JSON handling, and HTTP server development.
+2. Learn idiomatic error handling, dependency boundaries, and how to keep code simple under growth.
+3. Get comfortable with the standard library before relying heavily on external packages.
+
+## Advanced Concepts
+Advanced work means understanding runtime behavior, concurrency or parallelism, memory implications, architecture patterns, profiling, and tradeoffs between clarity and performance. Advanced work means making better tradeoffs, building larger systems, and understanding why one design decision is stronger than another.
+1. Move into goroutines, channels, concurrency patterns, context propagation, profiling, and production observability.
+2. Understand the tradeoffs between simplicity and flexibility in Go architecture.
+3. Study deployment and performance behaviors common in backend services written in Go.
+
+## Foundation Topic 1
+Start with variables, functions, slices, maps, structs, and the simple syntax that makes Go approachable and explicit. When studying Go, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 2
+Understand package structure, error returns, and why Go favors readability and composition over heavy abstraction. When studying Go, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 3
+Practice writing command-line tools and tiny servers to build confidence quickly. When studying Go, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 1
+Study interfaces, methods, modules, testing, JSON handling, and HTTP server development. When studying Go, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 2
+Learn idiomatic error handling, dependency boundaries, and how to keep code simple under growth. When studying Go, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 3
+Get comfortable with the standard library before relying heavily on external packages. When studying Go, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 1
+Move into goroutines, channels, concurrency patterns, context propagation, profiling, and production observability. When studying Go, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 2
+Understand the tradeoffs between simplicity and flexibility in Go architecture. When studying Go, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 3
+Study deployment and performance behaviors common in backend services written in Go. When studying Go, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Struct Example
+Study the following go example carefully, then change one part and observe how the output or behavior changes.
+```go
+package main
+
+import "fmt"
+
+type Course struct {
+    Title string
+}
+
+func main() {
+    course := Course{Title: "Go Basics"}
+    fmt.Println(course.Title)
+}
+```
+
+## Goroutine Example
+Study the following go example carefully, then change one part and observe how the output or behavior changes.
+```go
+package main
+
+import (
+    "fmt"
+    "time"
+)
+
+func main() {
+    go func() {
+        fmt.Println("running in a goroutine")
+    }()
+    time.Sleep(100 * time.Millisecond)
+}
+```
+
+## How To Study This Topic Deeply
+For deep learning, do not read Go passively. First, read the concept and restate it in your own words. Next, type the sample code manually instead of copy-pasting it. Then modify the example, break it on purpose, and fix it. Finally, build a tiny project or solve a small problem that forces you to use the concept without looking at the answer immediately.
+
+## Full Concept Coverage Checklist
+Before moving on, make sure you can explain the following areas with confidence.
+Beginner coverage:
+1. Start with variables, functions, slices, maps, structs, and the simple syntax that makes Go approachable and explicit.
+2. Understand package structure, error returns, and why Go favors readability and composition over heavy abstraction.
+3. Practice writing command-line tools and tiny servers to build confidence quickly.
+Intermediate coverage:
+1. Study interfaces, methods, modules, testing, JSON handling, and HTTP server development.
+2. Learn idiomatic error handling, dependency boundaries, and how to keep code simple under growth.
+3. Get comfortable with the standard library before relying heavily on external packages.
+Advanced coverage:
+1. Move into goroutines, channels, concurrency patterns, context propagation, profiling, and production observability.
+2. Understand the tradeoffs between simplicity and flexibility in Go architecture.
+3. Study deployment and performance behaviors common in backend services written in Go.
+
+## Practice Roadmap
+Solve tiny exercises daily, then write medium-sized scripts and refactor them. The goal is not just making code run but making it readable on the second pass. Build a concurrent API service in Go with clear package boundaries, tests, and observability hooks.
+
+## Project Ideas
+A good way to master Go is to build in layers. Start with one micro project that uses only the beginner topics. Then build one medium project using the intermediate concepts. Finally, create one polished project that demonstrates the advanced ideas, documentation, testing, and thoughtful tradeoff decisions.
+
+## Interview And Revision Focus
+If you are learning Go for placements, freelancing, or job readiness, focus on being able to define core terms clearly, compare similar concepts, write code without depending on autocomplete for every line, debug small mistakes quickly, and explain why your chosen solution is better than at least one alternative.
+
+## Common Mistakes
+A common mistake when learning Go is rushing into advanced syntax before the foundational mental model is stable. Another is copying code without predicting what should happen first. Slow practice, small experiments, and regular explanation in your own words will make this topic stick.

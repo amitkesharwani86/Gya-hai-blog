@@ -1,0 +1,116 @@
+---
+title: "AngularJS Tutorial"
+description: "Learn AngularJS as a legacy framework, including directives, scopes, controllers, and safe migration-minded maintenance."
+---
+
+# Master AngularJS
+
+This guide takes you from beginner to advanced AngularJS concepts with practical examples, important ideas to master, and a clear progression for real projects.
+
+Use the sections below in order. If a topic feels heavy, slow down and practice the code samples before moving on.
+## Who Should Learn This
+Learn AngularJS as a legacy framework, including directives, scopes, controllers, and safe migration-minded maintenance. This path is for learners who want to build user interfaces, understand browser behavior, and move from static pages to production-ready web apps.
+
+## Complete Topic Map
+This tutorial is designed as a full learning path instead of a short article. Work through the concepts in this order so your understanding grows layer by layer.
+1. Start with the MVC-style mental model, modules, controllers, directives, expressions, and two-way binding.
+2. Understand scopes, digest cycles, and why AngularJS code behaves differently from modern component-first frameworks.
+3. Practice reading and maintaining existing code rather than expecting current best practices to map directly.
+1. Study services, dependency injection, routing, forms, filters, and directive-based reusable behavior.
+2. Learn how to reduce coupling and avoid excessive logic inside templates or controllers.
+3. Get comfortable with maintenance tasks such as replacing brittle bindings and adding tests around legacy behavior.
+1. Advanced AngularJS work usually involves stabilization, risk reduction, and migration planning to newer frameworks.
+2. Understand performance issues around watchers, large templates, and two-way binding-heavy pages.
+3. Learn how to carve out islands of modern code while preserving business-critical legacy flows.
+
+## Beginner Foundations
+Start with page structure, syntax, file organization, and the smallest useful workflow. Focus on reading examples, changing one thing at a time, and understanding what the browser actually renders. At this stage, your goal is to build comfort with the syntax, vocabulary, and mental models that make AngularJS usable.
+1. Start with the MVC-style mental model, modules, controllers, directives, expressions, and two-way binding.
+2. Understand scopes, digest cycles, and why AngularJS code behaves differently from modern component-first frameworks.
+3. Practice reading and maintaining existing code rather than expecting current best practices to map directly.
+
+## Intermediate Concepts
+Move into reusable components, layout systems, stateful behavior, debugging with browser tools, and patterns that improve maintainability when the codebase grows. Intermediate learning is where isolated syntax turns into real problem solving.
+1. Study services, dependency injection, routing, forms, filters, and directive-based reusable behavior.
+2. Learn how to reduce coupling and avoid excessive logic inside templates or controllers.
+3. Get comfortable with maintenance tasks such as replacing brittle bindings and adding tests around legacy behavior.
+
+## Advanced Concepts
+Study performance budgets, accessibility audits, architecture tradeoffs, design systems, SSR or SSG behavior where relevant, and strategies for scaling teams and code. Advanced work means making better tradeoffs, building larger systems, and understanding why one design decision is stronger than another.
+1. Advanced AngularJS work usually involves stabilization, risk reduction, and migration planning to newer frameworks.
+2. Understand performance issues around watchers, large templates, and two-way binding-heavy pages.
+3. Learn how to carve out islands of modern code while preserving business-critical legacy flows.
+
+## Foundation Topic 1
+Start with the MVC-style mental model, modules, controllers, directives, expressions, and two-way binding. When studying AngularJS, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 2
+Understand scopes, digest cycles, and why AngularJS code behaves differently from modern component-first frameworks. When studying AngularJS, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Foundation Topic 3
+Practice reading and maintaining existing code rather than expecting current best practices to map directly. When studying AngularJS, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 1
+Study services, dependency injection, routing, forms, filters, and directive-based reusable behavior. When studying AngularJS, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 2
+Learn how to reduce coupling and avoid excessive logic inside templates or controllers. When studying AngularJS, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Intermediate Topic 3
+Get comfortable with maintenance tasks such as replacing brittle bindings and adding tests around legacy behavior. When studying AngularJS, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 1
+Advanced AngularJS work usually involves stabilization, risk reduction, and migration planning to newer frameworks. When studying AngularJS, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 2
+Understand performance issues around watchers, large templates, and two-way binding-heavy pages. When studying AngularJS, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Advanced Topic 3
+Learn how to carve out islands of modern code while preserving business-critical legacy flows. When studying AngularJS, do not stop at the definition. You should be able to explain why this idea matters, where it appears in real projects, which mistakes beginners commonly make, and how to verify that your implementation is correct.
+
+## Controller Example
+Study the following javascript example carefully, then change one part and observe how the output or behavior changes.
+```javascript
+angular.module("app", [])
+  .controller("MainCtrl", function ($scope) {
+    $scope.title = "AngularJS Basics";
+  });
+```
+
+## ng-repeat
+Study the following html example carefully, then change one part and observe how the output or behavior changes.
+```html
+<ul ng-app="app" ng-controller="MainCtrl">
+  <li ng-repeat="topic in ['HTML', 'CSS', 'JS']">{{ topic }}</li>
+</ul>
+```
+
+## How To Study This Topic Deeply
+For deep learning, do not read AngularJS passively. First, read the concept and restate it in your own words. Next, type the sample code manually instead of copy-pasting it. Then modify the example, break it on purpose, and fix it. Finally, build a tiny project or solve a small problem that forces you to use the concept without looking at the answer immediately.
+
+## Full Concept Coverage Checklist
+Before moving on, make sure you can explain the following areas with confidence.
+Beginner coverage:
+1. Start with the MVC-style mental model, modules, controllers, directives, expressions, and two-way binding.
+2. Understand scopes, digest cycles, and why AngularJS code behaves differently from modern component-first frameworks.
+3. Practice reading and maintaining existing code rather than expecting current best practices to map directly.
+Intermediate coverage:
+1. Study services, dependency injection, routing, forms, filters, and directive-based reusable behavior.
+2. Learn how to reduce coupling and avoid excessive logic inside templates or controllers.
+3. Get comfortable with maintenance tasks such as replacing brittle bindings and adding tests around legacy behavior.
+Advanced coverage:
+1. Advanced AngularJS work usually involves stabilization, risk reduction, and migration planning to newer frameworks.
+2. Understand performance issues around watchers, large templates, and two-way binding-heavy pages.
+3. Learn how to carve out islands of modern code while preserving business-critical legacy flows.
+
+## Practice Roadmap
+Build small clones first, then rebuild the same interface with cleaner semantics, stronger responsiveness, and better naming. Repetition matters more than novelty in the early stages. Audit a legacy AngularJS module, document its flows, and create a migration plan toward a modern component architecture.
+
+## Project Ideas
+A good way to master AngularJS is to build in layers. Start with one micro project that uses only the beginner topics. Then build one medium project using the intermediate concepts. Finally, create one polished project that demonstrates the advanced ideas, documentation, testing, and thoughtful tradeoff decisions.
+
+## Interview And Revision Focus
+If you are learning AngularJS for placements, freelancing, or job readiness, focus on being able to define core terms clearly, compare similar concepts, write code without depending on autocomplete for every line, debug small mistakes quickly, and explain why your chosen solution is better than at least one alternative.
+
+## Common Mistakes
+A common mistake when learning AngularJS is rushing into advanced syntax before the foundational mental model is stable. Another is copying code without predicting what should happen first. Slow practice, small experiments, and regular explanation in your own words will make this topic stick.
